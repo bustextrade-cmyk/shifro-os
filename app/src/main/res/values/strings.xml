@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Шифро.VPN</string>
+    <string name="brand">Шифро.Ком</string>
+    <string name="headline">Подписка и туннель</string>
+    <string name="lead">Вставьте vless:// или ссылку подписки. На Android трафик приложений идёт через VpnService.</string>
+    <string name="hint_sub">vless://… или https://…/sub/…</string>
+    <string name="save">Сохранить</string>
+    <string name="connect">Подключить VPN</string>
+    <string name="disconnect">Отключить VPN</string>
+    <string name="status_off">VPN выкл</string>
+    <string name="status_on">VPN вкл</string>
+    <string name="notif_title">Шифро.VPN</string>
+    <string name="notif_text">Туннель активен</string>
+    <string name="engine_stub">Движок: каркас (подключите xray/sing-box в TunnelEngine)</string>
+</resources>

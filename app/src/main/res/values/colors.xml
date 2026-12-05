@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sand">#FFF3F2EE</color>
+    <color name="sand_deep">#FFECEEF2</color>
+    <color name="ink">#FF111111</color>
+    <color name="muted">#FF6B7280</color>
+    <color name="accent">#FF2388FF</color>
+    <color name="accent_2">#FF1675DF</color>
+    <color name="accent_soft">#FFDBEAFE</color>
+    <color name="ok">#FF00A86B</color>
+    <color name="line">#FFE5E7EB</color>
+    <color name="surface">#FFFFFFFF</color>
+</resources>
