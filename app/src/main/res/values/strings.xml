@@ -1,9 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Шифро.VPN</string>
+    <string name="app_name">Шифро.ОС</string>
     <string name="brand">Шифро.Ком</string>
+    <string name="os_name">Шифро.ОС</string>
+    <string name="os_tagline">Подготовка под X96Q · Android TV</string>
+    <string name="os_eyebrow">Домашний экран</string>
+    <string name="os_hero">Спокойный экран.\nСвой VPN рядом.</string>
+    <string name="os_hero_lead">Редизайн оболочки заранее: плитки под пульт, бренд Шифро.Ком, вход в VPN и YouTube. Когда приедет приставка — ставите APK и назначаете лаунчером.</string>
+    <string name="os_footer">Play Market на прошивке X96Q уже обычно есть. Мы не вшиваем GMS — ставим оболочку и Шифро.VPN поверх.</string>
+
+    <string name="tile_vpn">Шифро.VPN</string>
+    <string name="tile_youtube">YouTube</string>
+    <string name="tile_youtube_hint">После VPN</string>
+    <string name="tile_apps">Приложения</string>
+    <string name="tile_apps_hint">Все программы</string>
+    <string name="tile_settings">Настройки</string>
+    <string name="tile_settings_hint">Система Android</string>
+
     <string name="headline">Подписка и туннель</string>
-    <string name="lead">Вставьте vless:// или ссылку подписки. На Android трафик приложений идёт через VpnService.</string>
+    <string name="lead">Вставьте vless:// или ссылку подписки. На Android / X96Q трафик приложений идёт через VpnService.</string>
     <string name="hint_sub">vless://… или https://…/sub/…</string>
     <string name="save">Сохранить</string>
     <string name="connect">Подключить VPN</string>
@@ -13,4 +28,6 @@
     <string name="notif_title">Шифро.VPN</string>
     <string name="notif_text">Туннель активен</string>
     <string name="engine_stub">Движок: каркас (подключите xray/sing-box в TunnelEngine)</string>
+    <string name="toast_no_youtube">YouTube не найден — установите из Play Market</string>
+    <string name="toast_apps_count">Найдено приложений: %d</string>
 </resources>
